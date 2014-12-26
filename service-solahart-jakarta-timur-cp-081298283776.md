@@ -1,6 +1,6 @@
-Service Solahart +62 21-91389699 - +62 81298283776
+Service Solahart jakarta timur +62 21-91389699 - +62 81298283776
 CV.EKA MANDIRI JAYA melayani service / perbaikan & penjualan 
-Solahart water heater untuk wilayah jakarta utara khususnya.
+Solahart water heater untuk wilayah jakarta timur khususnya.
 layanan service solahart:
 - tidak panas
 - tanky / pipa bocor
